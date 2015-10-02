@@ -1,4 +1,4 @@
-### Feature 08: Nombre en mayucula
+### Feature 08: Nombre en mayuscula
 
 Crear un metodo que nos devuelva el nombre en mayuscula, no recibe nada y devuelve un string
 

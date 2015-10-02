@@ -20,5 +20,7 @@ Los commits tendrán el siguiente formato:
 
 [Fraction](Fraction)
 
+[Point](Point)
+
   
 

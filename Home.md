@@ -17,6 +17,7 @@ Los commits tendrán el siguiente formato:
 
 # Tareas para cada clase:
 [DecimalCollection](DecimalCollection)
+
 [Fraction](Fraction)
 
   

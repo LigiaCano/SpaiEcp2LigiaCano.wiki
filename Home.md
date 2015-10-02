@@ -16,7 +16,7 @@ Los commits tendrán el siguiente formato:
 * Creado test XX en la clase XX
 
 # Tareas para cada clase:
-[DecimalColletion](https://github.com/LigiaCano/SpaiEcp2LigiaCano.wiki.git)
+[DecimalCollection](DecimalCollection)
 
   
 

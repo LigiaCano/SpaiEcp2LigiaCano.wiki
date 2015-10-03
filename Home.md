@@ -26,7 +26,7 @@ Los commits tendrán el siguiente formato:
 
 # Plazos:
 * Las mejoras deben ser entregadas hasta el **6 de Octubre**
-* En caso de que haya errores se crearan nuevos ticket que deberan ser solucionados hasta el **8 de Octubre**
+* En caso de que haya errores se crearan nuevos tickets que deberan ser solucionados hasta el **8 de Octubre**
 
   
 
